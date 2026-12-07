@@ -12,7 +12,7 @@ sudo apt install -y git
 git clone --depth 1 https://github.com/bbaranoff/install && cd install
 sudo ./install.sh osmo-dsp        # without GNU Radio and gr-gsm
 sudo ./install.sh osmo-all        # or: with GNU Radio, gr-osmosdr, gr-gsm
-sudo dspcon --dl-rom-web          # once: the TI DSP ROM (not here, see below); Ctrl-C when it runs
+sudo dspcon --dl-rom-web          # once: the TI DSP ROM (not here, see below); it fetches, then ends
 sudo osmo-all tmux
 ```
 
