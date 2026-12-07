@@ -41,5 +41,5 @@ apt-get install -y "$META"
 install -D -m 644 -t /opt/GSM/firmware/board/compal_e88 "$HERE"/firmware/layer1.highram.bin "$HERE"/firmware/layer1.highram.elf
 echo
 echo "install.sh: $META installed from the snapshot of $(cat "$HERE/SNAPSHOT_DATE")."
-echo "Still yours to fetch, once: sudo dspcon --dl-rom-web   (the TI DSP ROM, in no package; Ctrl-C when it runs)"
+echo "Still yours to fetch, once: sudo dspcon --dl-rom-web   (the TI DSP ROM, in no package; it fetches, then ends)"
 echo "Then: sudo osmo-all tmux"
