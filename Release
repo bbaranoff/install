@@ -1,16 +1,20 @@
-Date: Mon, 07 Dec 2026 08:44:00 +0000
+Date: Mon, 07 Dec 2026 08:57:22 +0000
 Label: osmo-install-snapshot
 Origin: osmo-install-snapshot
 Suite: frozen
 MD5Sum:
- 1438d55da7999ed705dd6641167fa33c          1184718 Packages
- e52ab1d30fd470e9d54af5c4e0faa28a           325351 Packages.gz
+ b6e2b95ffb9495ff65693b61a38f5cfa          1464479 Packages
+ a2862ab738959781c1c197706bb9729d           395618 Packages.gz
+ 9660563df48a52c948bacaefead04dfc             1277 Release
 SHA1:
- 07656efbe85dacf61ed0a8d14ea59541bd6622ba          1184718 Packages
- e537dd89aa3d0b0d079142af4c5c89b6defea6c4           325351 Packages.gz
+ 651e30df2a9752bbb6e35935ef4620afb8addf6d          1464479 Packages
+ f487baa029d90ae0cdbcc697d9cb603cc6c20035           395618 Packages.gz
+ f30744919c2503a4b327b8c08cc34eb34fb705c3             1277 Release
 SHA256:
- df557ec3f6bc50fc2cdd75d0fc3c7cb7b165370660d03e491cedc5c022a12428          1184718 Packages
- fadea2637e7d820b378387d678cfdcd8d562d20282c3eced5c8848bf378e23e7           325351 Packages.gz
+ 56e59ceed6eeb109b87a4b2f9e4f746127b9a820e44d4ee9ecd6f48036a42a46          1464479 Packages
+ 1e9721dc327d3f4173add4eebfdf548779fb8d6abe69104ea351449bdefee3d3           395618 Packages.gz
+ 20d0799af4504617dfa7928b78cc687afddb8a00b2072cb95f126b3baf4f5a28             1277 Release
 SHA512:
- 84f87e3ef1d0c47fa1e029cc97b77aad1e2d8d9aa207dc97516c7601a2cd094b2732eb46bda43aa98cbe688f1706c679f253ac4faab84f5b57e5bb6a07e05b5c          1184718 Packages
- 2685388c111eeb7643bfaa21dec0987c58fbccee8dacfe5ec667dd7f8c8d583a854ef8892210ca249c411476d22dc818437e1078f9b64a0e7b00c915dfb0ba90           325351 Packages.gz
+ 3dbb001c1ed912ce7147ed6cfdbbfc4205e66cc44519fafbf62d21377d172f3188b075cdf3abb37452815578855ab6516f27a575c7f084fa72cbb0cea879b1bd          1464479 Packages
+ 33dc130be6dc8515da1651c5de958dac223a1a8f87b32377e6728101bf567c7690aa4e91d8b04c50347293fb4f988315239b8383448f94bc1d3fb56b0f0180c1           395618 Packages.gz
+ dd5542695df4342b8408a0adf2a3d7d42c220a78c376ef07750bfd95df71eefbdd684f80ae3ccafafdf62794bc854f6bc95d46c7d75260303d9ed90299e2dc69             1277 Release
