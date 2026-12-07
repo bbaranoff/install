@@ -6,9 +6,10 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 WANT="${WANT:-osmo-banc-repo osmo-all osmo-dsp osmo-operator-full curl software-properties-common}"
-TMP="$(mktemp -d /var/tmp/install-snap.XXXXXX)"; trap 'rm -rf "$TMP"' EXIT
+# next to debs/, on the same filesystem: the .deb files are hard-linked, never copied
+TMP="$(mktemp -d "$HERE/.snap.XXXXXX")"; trap 'rm -rf "$TMP"' EXIT
 mkdir -p "$TMP/got"
-[ -d "$HERE/debs" ] && cp "$HERE"/debs/*.deb "$TMP/got/" 2>/dev/null || true   # an earlier run: not fetched again
+[ -d "$HERE/debs" ] && cp -l "$HERE"/debs/*.deb "$TMP/got/" 2>/dev/null || true   # an earlier run: not fetched again
 
 # passe <manifest> <apt-get arguments...> : apt in a private root whose "installed" set is the manifest
 passe() {
@@ -49,8 +50,18 @@ S
     local APT=(apt-get -o Dir="$R" -o Dir::State::status="$R/var/lib/dpkg/status" -o Debug::NoLocking=1
          -o APT::Architecture=amd64 -o APT::Architectures::=amd64 -o APT::Sandbox::User=root
          -o Dir::Bin::methods=/usr/lib/apt/methods -o Dir::Bin::dpkg=/usr/bin/dpkg)
-    "${APT[@]}" -qq update
-    cp "$TMP"/got/*.deb "$R/var/cache/apt/archives/" 2>/dev/null || true
+    # one index for all the passes (the PPA's CDN can serve an older one for a few minutes after a publication)
+    if [ -d "$TMP/lists" ]; then rmdir "$R/var/lib/apt/lists/partial" "$R/var/lib/apt/lists"; cp -a "$TMP/lists" "$R/var/lib/apt/lists"
+    else
+        local essai
+        for essai in 1 2 3 4 5 6 7 8 9 10; do
+            "${APT[@]}" -qq update
+            LC_ALL=C "${APT[@]}" -s install $WANT >/dev/null 2>&1 && break
+            echo "snapshot.sh: the index does not have everything yet ($WANT), again in 30 s ($essai/10)" >&2; sleep 30
+        done
+        cp -a "$R/var/lib/apt/lists" "$TMP/lists"
+    fi
+    cp -l "$TMP"/got/*.deb "$R/var/cache/apt/archives/" 2>/dev/null || true
     local a
     for a in "$@"; do
         if [ "$a" = base-upgrades ]; then
@@ -76,7 +87,7 @@ PY
     for a in "$@"; do
         [ "$a" = base-upgrades ] || LC_ALL=C "${APT[@]}" -y -s $a | awk '/^Inst /{print $2}' >> "$TMP/names"
     done
-    cp -n "$R"/var/cache/apt/archives/*.deb "$TMP/got/" 2>/dev/null || true
+    cp -ln "$R"/var/cache/apt/archives/*.deb "$TMP/got/" 2>/dev/null || true
     rm -rf "$R"
 }
 : > "$TMP/names"
@@ -91,7 +102,7 @@ for f in "$TMP"/got/*.deb; do
     grep -qxF "$n" "$TMP/names.u" || continue                      # a leftover of an earlier snapshot
     # GitHub refuses files of 100 MB and more; none of those is needed by the bench (kernel, firmware)
     if [ "$(stat -c %s "$f")" -ge 95000000 ]; then echo "$(basename "$f")" >> "$HERE/EXCLUDED.new"; continue; fi
-    cp "$f" "$HERE/debs/"
+    cp -l "$f" "$HERE/debs/"
 done
 : >> "$HERE/EXCLUDED.new"; mv "$HERE/EXCLUDED.new" "$HERE/EXCLUDED"
 cd "$HERE"

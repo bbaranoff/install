@@ -5,9 +5,6 @@ The GSM bench of <https://github.com/bbaranoff/c54x.org> (PPA `ppa:pl4ystore/ppa
 as it was on the date in [`SNAPSHOT_DATE`](SNAPSHOT_DATE). The bench's own packages, Osmocom's, and Ubuntu's.
 Installing from here gives the same versions whatever the PPA, Osmocom or Ubuntu publish later.
 
-> **Snapshot in progress (2026-12-07).** This first snapshot predates the publication of `osmo-banc-repo` and of the
-> last uploads in the PPA: `install.sh` needs the next one. This note goes away when it is in.
-
 ## Install
 
 ```sh

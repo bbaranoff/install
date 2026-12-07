@@ -37,7 +37,7 @@ bsdutils	1:2.39.3-9ubuntu6.7	amd64	ubuntu noble	debs/bsdutils_1%3a2.39.3-9ubuntu
 bubblewrap	0.9.0-1ubuntu0.3	amd64	ubuntu noble	debs/bubblewrap_0.9.0-1ubuntu0.3_amd64.deb
 build-essential	12.10ubuntu1	amd64	ubuntu noble	debs/build-essential_12.10ubuntu1_amd64.deb
 bzip2	1.0.8-5.1ubuntu0.1	amd64	ubuntu noble	debs/bzip2_1.0.8-5.1ubuntu0.1_amd64.deb
-c54x-exe	0.1+git202612061816.43de793~noble1	amd64	ppa:pl4ystore/ppa	debs/c54x-exe_0.1+git202612061816.43de793~noble1_amd64.deb
+c54x-exe	0.1+git202612070424.43de793~noble1	amd64	ppa:pl4ystore/ppa	debs/c54x-exe_0.1+git202612070424.43de793~noble1_amd64.deb
 ca-certificates	20261130ubuntu0.24.04.1	all	ubuntu noble	debs/ca-certificates_20261130ubuntu0.24.04.1_all.deb
 castxml	0.6.3-1build2	amd64	ubuntu noble	debs/castxml_0.6.3-1build2_amd64.deb
 catch2	3.4.0-1build1	amd64	ubuntu noble	debs/catch2_3.4.0-1build1_amd64.deb
@@ -141,7 +141,7 @@ gr-funcube	3.10.0~rc3-4build2	amd64	ubuntu noble	debs/gr-funcube_3.10.0~rc3-4bui
 gr-gsm	1.0.0+git202612070406.71e9630~noble1	amd64	ppa:pl4ystore/ppa	debs/gr-gsm_1.0.0+git202612070406.71e9630~noble1_amd64.deb
 gr-iqbal	0.38.2-2build14	amd64	ubuntu noble	debs/gr-iqbal_0.38.2-2build14_amd64.deb
 gr-osmosdr	0.2.5-2.1build3	amd64	ubuntu noble	debs/gr-osmosdr_0.2.5-2.1build3_amd64.deb
-grgsm-exe	0.1+git202612061816.43de793~noble1	amd64	ppa:pl4ystore/ppa	debs/grgsm-exe_0.1+git202612061816.43de793~noble1_amd64.deb
+grgsm-exe	0.1+git202612070424.43de793~noble1	amd64	ppa:pl4ystore/ppa	debs/grgsm-exe_0.1+git202612070424.43de793~noble1_amd64.deb
 groff-base	1.23.0-3build2	amd64	ubuntu noble	debs/groff-base_1.23.0-3build2_amd64.deb
 gsettings-desktop-schemas	46.1-0ubuntu1	all	ubuntu noble	debs/gsettings-desktop-schemas_46.1-0ubuntu1_all.deb
 gstreamer1.0-alsa	1.24.2-1ubuntu0.7	amd64	ubuntu noble	debs/gstreamer1.0-alsa_1.24.2-1ubuntu0.7_amd64.deb
@@ -954,23 +954,24 @@ ocl-icd-libopencl1	2.3.2-1build1	amd64	ubuntu noble	debs/ocl-icd-libopencl1_2.3.
 openssh-client	1:9.6p1-3ubuntu13.20	amd64	ubuntu noble	debs/openssh-client_1%3a9.6p1-3ubuntu13.20_amd64.deb
 openssl	3.0.13-0ubuntu3.18	amd64	ubuntu noble	debs/openssl_3.0.13-0ubuntu3.18_amd64.deb
 openvpn	2.6.19-0ubuntu0.24.04.5	amd64	ubuntu noble	debs/openvpn_2.6.19-0ubuntu0.24.04.5_amd64.deb
-osmo-all	0.1+git202612061700.609319d~noble1	all	ppa:pl4ystore/ppa	debs/osmo-all_0.1+git202612061700.609319d~noble1_all.deb
-osmo-banc-interface	0.1+git202612061730.3560eef~noble1	all	ppa:pl4ystore/ppa	debs/osmo-banc-interface_0.1+git202612061730.3560eef~noble1_all.deb
+osmo-all	0.1+git202612070550.e529725~noble1	all	ppa:pl4ystore/ppa	debs/osmo-all_0.1+git202612070550.e529725~noble1_all.deb
+osmo-banc-interface	0.1+git202612070814.23d7541~noble1	all	ppa:pl4ystore/ppa	debs/osmo-banc-interface_0.1+git202612070814.23d7541~noble1_all.deb
 osmo-banc-operator	0.1+git202612070431.ba77374~noble1	all	ppa:pl4ystore/ppa	debs/osmo-banc-operator_0.1+git202612070431.ba77374~noble1_all.deb
 osmo-banc-pbx	0.1+git202612061215.c8eb98a~noble1	all	ppa:pl4ystore/ppa	debs/osmo-banc-pbx_0.1+git202612061215.c8eb98a~noble1_all.deb
+osmo-banc-repo	0.1+git202612070550.e529725~noble1	all	ppa:pl4ystore/ppa	debs/osmo-banc-repo_0.1+git202612070550.e529725~noble1_all.deb
 osmo-bsc	1.15.0	amd64	osmocom:/latest	debs/osmo-bsc_1.15.0_amd64.deb
 osmo-bts-trx	1.12.0	amd64	osmocom:/latest	debs/osmo-bts-trx_1.12.0_amd64.deb
-osmo-dsp	0.1+git202612061700.609319d~noble1	all	ppa:pl4ystore/ppa	debs/osmo-dsp_0.1+git202612061700.609319d~noble1_all.deb
+osmo-dsp	0.1+git202612070550.e529725~noble1	all	ppa:pl4ystore/ppa	debs/osmo-dsp_0.1+git202612070550.e529725~noble1_all.deb
 osmo-ggsn	1.15.0	amd64	osmocom:/latest	debs/osmo-ggsn_1.15.0_amd64.deb
 osmo-hlr	1.9.5	amd64	osmocom:/latest	debs/osmo-hlr_1.9.5_amd64.deb
 osmo-mgw	1.16.1	amd64	osmocom:/latest	debs/osmo-mgw_1.16.1_amd64.deb
 osmo-msc	1.16.0	amd64	osmocom:/latest	debs/osmo-msc_1.16.0_amd64.deb
-osmo-operator-full	0.1+git202612070501.a0c1f30~noble1	all	ppa:pl4ystore/ppa	debs/osmo-operator-full_0.1+git202612070501.a0c1f30~noble1_all.deb
+osmo-operator-full	0.1+git202612070557.71a6f32~noble1	all	ppa:pl4ystore/ppa	debs/osmo-operator-full_0.1+git202612070557.71a6f32~noble1_all.deb
 osmo-pcu	1.5.3	amd64	osmocom:/latest	debs/osmo-pcu_1.5.3_amd64.deb
 osmo-sgsn	1.13.2	amd64	osmocom:/latest	debs/osmo-sgsn_1.13.2_amd64.deb
 osmo-sip-connector	1.7.2	amd64	osmocom:/latest	debs/osmo-sip-connector_1.7.2_amd64.deb
 osmo-stp	2.3.0	amd64	osmocom:/latest	debs/osmo-stp_2.3.0_amd64.deb
-osmocom-bb-host	0.2.0+git20261206.eac4eed~noble1	amd64	ppa:pl4ystore/ppa	debs/osmocom-bb-host_0.2.0+git20261206.eac4eed~noble1_amd64.deb
+osmocom-bb-host	0.2.0+git202612061216.eac4eed~noble1	amd64	ppa:pl4ystore/ppa	debs/osmocom-bb-host_0.2.0+git202612061216.eac4eed~noble1_amd64.deb
 osmocom-keyring	1.1.1	amd64	osmocom:/latest	debs/osmocom-keyring_1.1.1_amd64.deb
 osmocom-latest	1.1.0	amd64	osmocom:/latest	debs/osmocom-latest_1.1.0_amd64.deb
 packagekit	1.2.8-2ubuntu1.5	amd64	ubuntu noble	debs/packagekit_1.2.8-2ubuntu1.5_amd64.deb
@@ -1093,7 +1094,7 @@ python3.12	3.12.3-1ubuntu0.18	amd64	ubuntu noble	debs/python3.12_3.12.3-1ubuntu0
 python3.12-dev	3.12.3-1ubuntu0.18	amd64	ubuntu noble	debs/python3.12-dev_3.12.3-1ubuntu0.18_amd64.deb
 python3.12-minimal	3.12.3-1ubuntu0.18	amd64	ubuntu noble	debs/python3.12-minimal_3.12.3-1ubuntu0.18_amd64.deb
 python3.12-venv	3.12.3-1ubuntu0.18	amd64	ubuntu noble	debs/python3.12-venv_3.12.3-1ubuntu0.18_amd64.deb
-qosmo	0.1+git202612061816.6210a01~noble1	amd64	ppa:pl4ystore/ppa	debs/qosmo_0.1+git202612061816.6210a01~noble1_amd64.deb
+qosmo	0.1+git202612070424.6210a01~noble1	amd64	ppa:pl4ystore/ppa	debs/qosmo_0.1+git202612070424.6210a01~noble1_amd64.deb
 qt5-gtk-platformtheme	5.15.13+dfsg-1ubuntu1	amd64	ubuntu noble	debs/qt5-gtk-platformtheme_5.15.13+dfsg-1ubuntu1_amd64.deb
 qt6-base-dev-tools	6.4.2+dfsg-21.1build5	amd64	ubuntu noble	debs/qt6-base-dev-tools_6.4.2+dfsg-21.1build5_amd64.deb
 qt6-gtk-platformtheme	6.4.2+dfsg-21.1build5	amd64	ubuntu noble	debs/qt6-gtk-platformtheme_6.4.2+dfsg-21.1build5_amd64.deb

@@ -1040,18 +1040,18 @@ Description: high-quality block-sorting file compressor - utilities
 Original-Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
 
 Package: c54x-exe
-Version: 0.1+git202612061816.43de793~noble1
+Version: 0.1+git202612070424.43de793~noble1
 Architecture: amd64
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 898
 Depends: libc6 (>= 2.38), libtalloc2 (>= 2.0.4~git20101213), python3, curl
 Conflicts: c54x-exe-norom
 Replaces: c54x-exe-norom
-Filename: debs/c54x-exe_0.1+git202612061816.43de793~noble1_amd64.deb
-Size: 407102
-MD5sum: 71b459c87233550082f360881ec72b20
-SHA1: 553f7b4efbabbae12d78469a98a54090561dccf5
-SHA256: 29bd333ab8d8d63c1776cb4cc5d71c9cb27083ad954db47ad4ef57563d063228
+Filename: debs/c54x-exe_0.1+git202612070424.43de793~noble1_amd64.deb
+Size: 407100
+MD5sum: 14260a03105ce70bd4ef312f11f247d2
+SHA1: bc7c0ee4b4ab6e8489590626fff5ec14994c82a1
+SHA256: 4e5c70e501b4a547af9b00981909d756abb80b653d3f4b75cb1f51a5c561b1d6
 Section: net
 Priority: optional
 Homepage: https://github.com/bbaranoff/c54x_exe
@@ -3933,18 +3933,18 @@ Original-Maintainer: A. Maitland Bottoms <bottoms@debian.org>
 
 Package: grgsm-exe
 Source: c54x-exe
-Version: 0.1+git202612061816.43de793~noble1
+Version: 0.1+git202612070424.43de793~noble1
 Architecture: amd64
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 44
 Depends: libc6 (>= 2.38)
 Conflicts: osmo-build-grgsm-exe
 Replaces: osmo-build-grgsm-exe
-Filename: debs/grgsm-exe_0.1+git202612061816.43de793~noble1_amd64.deb
-Size: 14328
-MD5sum: febe2c09469937b9d0a44bfd821aab52
-SHA1: a5771f2b2913adb14fd8ba50477371b91c43651b
-SHA256: da1691999ea03d8aa41c37fec14bf3a2693a6dcd70d0a42026f7213c2a85c27f
+Filename: debs/grgsm-exe_0.1+git202612070424.43de793~noble1_amd64.deb
+Size: 14334
+MD5sum: 77099d427617494ae4e33c0577db1f1d
+SHA1: 6b15c72947e6f7266d7cff3117ddb9af84bdbae7
+SHA256: 9b146c9c8737405b08361ad4c8a8bdd0da045e22f42771ea740a620b6dc6d9be
 Section: net
 Priority: optional
 Homepage: https://github.com/bbaranoff/c54x_exe
@@ -26253,18 +26253,18 @@ Description: virtual private network daemon
 Original-Maintainer: Bernhard Schmidt <berni@debian.org>
 
 Package: osmo-all
-Version: 0.1+git202612061700.609319d~noble1
+Version: 0.1+git202612070550.e529725~noble1
 Architecture: all
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 8
-Depends: osmo-dsp, gr-gsm, grgsm-exe, gnuradio, gr-osmosdr
+Depends: osmo-dsp, gr-gsm, grgsm-exe, gnuradio, gr-osmosdr, osmo-banc-repo, osmo-bts-trx, osmo-sip-connector
 Breaks: osmo-norf-all
 Replaces: osmo-norf-all
-Filename: debs/osmo-all_0.1+git202612061700.609319d~noble1_all.deb
-Size: 1496
-MD5sum: a6fc9987ab7340a1218853187c33861e
-SHA1: e4e1c7543b682a8ffcb751f08b838dc8c59a0cf1
-SHA256: 54e24b03cb25b861fa718185814154841fb5c07c3b3465e1d237e68550b0de6f
+Filename: debs/osmo-all_0.1+git202612070550.e529725~noble1_all.deb
+Size: 1518
+MD5sum: 7430a32a03ebfcb0eeb3dc3020079eab
+SHA1: 95b41968a5f1bbdd6890c35e3fac055fecfe7d8c
+SHA256: c30c4f095ad3dbf182a1816affa1bf168e016cecbfc012fc3797128f17330233
 Section: metapackages
 Priority: optional
 Homepage: https://github.com/bbaranoff/osmo-ppa
@@ -26275,18 +26275,18 @@ Description: The GSM bench with the emulated Calypso phone - everything, GNU Rad
  grgsm_capture, grgsm_livemon, grgsm_decode run on it as on real air.
 
 Package: osmo-banc-interface
-Version: 0.1+git202612061730.3560eef~noble1
+Version: 0.1+git202612070814.23d7541~noble1
 Architecture: all
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
-Installed-Size: 375
-Depends: bash, python3, python3-numpy, libgsm1
+Installed-Size: 376
+Depends: bash, python3, python3-numpy, libgsm1, libosmocoding0, libosmogsm20, osmo-banc-repo
 Recommends: osmo-bts-trx, pulseaudio-utils
 Suggests: gr-gsm, gr-osmosdr
-Filename: debs/osmo-banc-interface_0.1+git202612061730.3560eef~noble1_all.deb
-Size: 95154
-MD5sum: 67c1d44d79c162c16f9353a384c16dfb
-SHA1: 622337bb67e216c14a9dc4477a556b9ffd623770
-SHA256: ec2bb5c721e4f8eb4413b1afc688be9dc56d3bb88603d4a6d5fdb75b096e660d
+Filename: debs/osmo-banc-interface_0.1+git202612070814.23d7541~noble1_all.deb
+Size: 95330
+MD5sum: 425cf2ea38da477367898210b7cc74e3
+SHA1: 3815cf3ff5899c3f7132070483cb54b9764c9e9c
+SHA256: 5765fff7e1e6cd56d60da7329cda764cecfdbb03220a5e2bd806046bc6455a56
 Section: net
 Priority: optional
 Homepage: https://github.com/bbaranoff/interface
@@ -26340,6 +26340,27 @@ Description: PBX of the GSM bench: the Asterisk configuration templates
  pjsip, dialplan, RTP, modules, AMI account, chan_dongle and chan_mobile templates.
  Rendered into /etc/asterisk by osmo-banc-operator (generate_configs.sh).
 
+Package: osmo-banc-repo
+Source: osmo-all
+Version: 0.1+git202612070550.e529725~noble1
+Architecture: all
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Installed-Size: 17
+Filename: debs/osmo-banc-repo_0.1+git202612070550.e529725~noble1_all.deb
+Size: 2978
+MD5sum: a5e4fc78b4ff20b569407e67e21e4c96
+SHA1: 68e17c99734b52e32c13c3971c090bdb3dbc85d3
+SHA256: 8670ef2cfb999baba8ab2f7b292490e8fe703225d570cf935e5e275d20ad8ecf
+Section: metapackages
+Priority: optional
+Homepage: https://github.com/bbaranoff/osmo-ppa
+Description: The Osmocom package repository for the GSM bench
+ Osmocom's apt repository (osmocom:/latest, xUbuntu_24.04) and its signing
+ key, shipped in the package: /usr/share/keyrings/osmocom.asc and
+ /etc/apt/sources.list.d/osmocom.list. Nothing is fetched at install.
+ The Osmocom network services (osmo-bts-trx, osmo-sip-connector, osmo-msc...)
+ come from it: after installing it, run apt update.
+
 Package: osmo-bsc
 Version: 1.15.0
 Architecture: amd64
@@ -26378,20 +26399,20 @@ Description: osmo-bts-trx GSM BTS with osmo-trx
 
 Package: osmo-dsp
 Source: osmo-all
-Version: 0.1+git202612061700.609319d~noble1
+Version: 0.1+git202612070550.e529725~noble1
 Architecture: all
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 16
-Depends: tmux, osmo-banc-operator, osmo-banc-pbx, osmo-banc-interface, osmocom-bb-host, qosmo, c54x-exe
-Recommends: osmo-stp, osmo-hlr, osmo-mgw, osmo-msc, osmo-bsc, osmo-bts-trx, osmo-sip-connector, asterisk
+Depends: tmux, osmo-banc-operator, osmo-banc-pbx, osmo-banc-interface, osmocom-bb-host, qosmo, c54x-exe, osmo-banc-repo, osmo-bts-trx, osmo-sip-connector
+Recommends: osmo-stp, osmo-hlr, osmo-mgw, osmo-msc, osmo-bsc, asterisk
 Suggests: curl
 Breaks: osmo-norf-dsp
 Replaces: osmo-norf-dsp
-Filename: debs/osmo-dsp_0.1+git202612061700.609319d~noble1_all.deb
-Size: 4778
-MD5sum: 48eed98b6d6e76365878362eea546308
-SHA1: c9f0d1a39cc59701d46c39342571c3a6eb43aa1d
-SHA256: 2d662f13646e74c94690de1618ba4f008cf3154f193419cdb67d42bb86e1f812
+Filename: debs/osmo-dsp_0.1+git202612070550.e529725~noble1_all.deb
+Size: 4784
+MD5sum: f5dd4309b0d31f388f0c84508b838829
+SHA1: 20bae13588a0d067265d2015a9264f6307319790
+SHA256: d61cada58efd161f2fdea1afebe3a5c0ded2a831f6fe29ab72e667d6413897fc
 Section: metapackages
 Priority: optional
 Homepage: https://github.com/bbaranoff/osmo-ppa
@@ -26403,8 +26424,9 @@ Description: The GSM bench with the emulated Calypso phone - without GNU Radio a
  The osmo-all command starts all of it in one tmux session.
  The configurations are installed rendered by osmo-banc-operator, at install.
  No GNU Radio, no gr-gsm: that is the package osmo-all. The Osmocom network
- services are recommended: they come from Osmocom's own repository (see the
- README of osmo-ppa). In no package, fetched once at your request: the TI DSP
+ services come from Osmocom's own repository, configured by osmo-banc-repo:
+ osmo-bts-trx and osmo-sip-connector are required, the others recommended.
+ In no package, fetched once at your request: the TI DSP
  ROM (dspcon --dl-rom-web) and the layer 1 firmware, from
  https://github.com/bbaranoff/firmware (qosmocon --dl-l1-web).
 
@@ -26492,17 +26514,17 @@ Description: OsmoMSC: Osmocom's Mobile Switching Center for 2G and 3G circuit-sw
   be translated to MAP if needed.
 
 Package: osmo-operator-full
-Version: 0.1+git202612070501.a0c1f30~noble1
+Version: 0.1+git202612070557.71a6f32~noble1
 Architecture: all
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 26
-Depends: tmux, osmo-banc-operator, osmo-banc-pbx, osmo-banc-interface, osmocom-bb-host, qosmo, c54x-exe
-Recommends: osmo-stp, osmo-hlr, osmo-mgw, osmo-msc, osmo-bsc, osmo-bts-trx, osmo-sip-connector, asterisk
-Filename: debs/osmo-operator-full_0.1+git202612070501.a0c1f30~noble1_all.deb
-Size: 7086
-MD5sum: aa28a43147f36b6184916ca33ad9962d
-SHA1: 8a735939fd948e4b7d074a4cf0ae806a1cd3f2cd
-SHA256: 94a8c320fa7929b62f0ed136a09242f5c44407b0a278001b63675d1ef985df68
+Depends: tmux, osmo-banc-operator, osmo-banc-pbx, osmo-banc-interface, osmocom-bb-host, qosmo, c54x-exe, osmo-banc-repo, osmo-bts-trx, osmo-sip-connector
+Recommends: osmo-stp, osmo-hlr, osmo-mgw, osmo-msc, osmo-bsc, asterisk
+Filename: debs/osmo-operator-full_0.1+git202612070557.71a6f32~noble1_all.deb
+Size: 7028
+MD5sum: 72f6a61d35c8fb031d74740571a8762a
+SHA1: 8645f30fc9a76193fb2b92c2a73e54b16f6c8f1c
+SHA256: 6ca9ac79abb920e18dd783e1c1c2af976cbed5d16b5b75448c113a2878fa0981
 Section: metapackages
 Priority: optional
 Homepage: https://github.com/bbaranoff/osmo-ppa
@@ -26519,8 +26541,9 @@ Description: The GSM bench of osmo-operator, as independent packages (the core)
  (apt), from the git repositories (built here with osmo-ppa's ppa.sh), or
  from the source packages of the PPA (apt source, built here); and says
  which module is installed, at which version, from where.
- The Osmocom network services are recommended: they come from Osmocom's own
- repository (see the README of osmo-ppa).
+ The Osmocom network services come from Osmocom's own repository, configured
+ by osmo-banc-repo: osmo-bts-trx and osmo-sip-connector are required, the
+ others recommended.
 
 Package: osmo-pcu
 Version: 1.5.3
@@ -26601,7 +26624,7 @@ Description: Osmocom SIGTRAN STP (Signaling Transfer Point)
   Routing, Global Title Translation.
 
 Package: osmocom-bb-host
-Version: 0.2.0+git20261206.eac4eed~noble1
+Version: 0.2.0+git202612061216.eac4eed~noble1
 Architecture: amd64
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 5022
@@ -26609,11 +26632,11 @@ Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgsm1 (>= 1.0.18), liblua
 Recommends: python3
 Conflicts: osmo-build-osmocom-bb, osmocom-bb
 Replaces: osmo-build-osmocom-bb
-Filename: debs/osmocom-bb-host_0.2.0+git20261206.eac4eed~noble1_amd64.deb
-Size: 1192720
-MD5sum: 9fb1e3470cd7439f44dd83194a4ede3f
-SHA1: ad7dc028e3566d1fe8422fd6deb8c7dad4a02486
-SHA256: 0d3540ef1af4c6f69eb74284d5caa2111de0423ce00211b2790f61487ca71692
+Filename: debs/osmocom-bb-host_0.2.0+git202612061216.eac4eed~noble1_amd64.deb
+Size: 1193626
+MD5sum: b4d7abd826f893d511c015926db2f0c2
+SHA1: 81f24eec1c688402e67227d4f0cbce98eab02717
+SHA256: 209e92231c0eb7d48492f3a82748cc2a8ba0e7e07a6ae296572f3aadb5838b00
 Section: net
 Priority: optional
 Homepage: https://github.com/bbaranoff/osmocom-bb
@@ -30052,21 +30075,21 @@ Description: Interactive high-level object-oriented language (pyvenv binary, ver
 Original-Maintainer: Matthias Klose <doko@debian.org>
 
 Package: qosmo
-Version: 0.1+git202612061816.6210a01~noble1
+Version: 0.1+git202612070424.6210a01~noble1
 Architecture: amd64
 Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
 Installed-Size: 29749
 Depends: libc6 (>= 2.38), libfdt1 (>= 1.7.0), libglib2.0-0t64 (>= 2.79.0), libpixman-1-0 (>= 0.19.6), libsctp1 (>= 1.0.12+dfsg), libslirp0 (>= 4.7.0), libtalloc2 (>= 2.1.0), zlib1g (>= 1:1.2.0), curl
 Conflicts: osmo-build-qosmo, osmo-build-qosmocon
 Replaces: osmo-build-qosmo, osmo-build-qosmocon
-Filename: debs/qosmo_0.1+git202612061816.6210a01~noble1_amd64.deb
-Size: 4655940
-MD5sum: 5276a0455163fbe1ef0437f7149872f2
-SHA1: 0c9d4a3e34a3e00fdd4cd25c1eb234777efdb653
-SHA256: 4980bc9f237c5cdb2c80514abcef7c3963de78d790e8d297069e169b91431e05
+Filename: debs/qosmo_0.1+git202612070424.6210a01~noble1_amd64.deb
+Size: 4655896
+MD5sum: 71234117d4e3b5a346d5e5fe0c14e6cb
+SHA1: 1cbeeddea9f86ab915b90ce5aa3bbe585c50ad8e
+SHA256: 6ccaa20c858f41c9e90422e5c6f103344a1fbcc978a404feeacda5487ae7ae53
 Section: net
 Priority: optional
-Homepage: https://github.com/bbaranoff/qosmO
+Homepage: https://github.com/bbaranoff/qosmo
 Description: QEMU with the Calypso phone machine, and qosmocon
  qemu-system-arm -M calypso (the ARM side of an emulated Calypso phone) in
  /opt/GSM/qemu-install, and qosmocon, which starts it, loads the OsmocomBB
