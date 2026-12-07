@@ -1,0 +1,16 @@
+Date: Mon, 07 Dec 2026 08:44:00 +0000
+Label: osmo-install-snapshot
+Origin: osmo-install-snapshot
+Suite: frozen
+MD5Sum:
+ 1438d55da7999ed705dd6641167fa33c          1184718 Packages
+ e52ab1d30fd470e9d54af5c4e0faa28a           325351 Packages.gz
+SHA1:
+ 07656efbe85dacf61ed0a8d14ea59541bd6622ba          1184718 Packages
+ e537dd89aa3d0b0d079142af4c5c89b6defea6c4           325351 Packages.gz
+SHA256:
+ df557ec3f6bc50fc2cdd75d0fc3c7cb7b165370660d03e491cedc5c022a12428          1184718 Packages
+ fadea2637e7d820b378387d678cfdcd8d562d20282c3eced5c8848bf378e23e7           325351 Packages.gz
+SHA512:
+ 84f87e3ef1d0c47fa1e029cc97b77aad1e2d8d9aa207dc97516c7601a2cd094b2732eb46bda43aa98cbe688f1706c679f253ac4faab84f5b57e5bb6a07e05b5c          1184718 Packages
+ 2685388c111eeb7643bfaa21dec0987c58fbccee8dacfe5ec667dd7f8c8d583a854ef8892210ca249c411476d22dc818437e1078f9b64a0e7b00c915dfb0ba90           325351 Packages.gz
